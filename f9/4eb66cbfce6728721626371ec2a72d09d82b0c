@@ -1,0 +1,19 @@
+index.html
+  s_c57e6b2d8add5f::t_027677fa34bfb3 214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f94eb66cbfce6728721626371ec2a72d09d82b0c",
+  "prompts": {},
+  "sessions": {
+    "s_c57e6b2d8add5f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "05950b35-bc8d-4450-a020-a98976ca3895",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sofia Lescano Carroll <sofia.lescano-carroll@alan.eu>"
+    }
+  }
+}
