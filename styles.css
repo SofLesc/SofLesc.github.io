@@ -120,17 +120,46 @@ h3 {
     background: #999;
     font-size: 80%;
 }
-.post-category-design {
-    background: #5aba59;
+/* One color per talk category */
+.post-category-ai {
+    background: #c2410c;
 }
-.post-category-pure {
+.post-category-methodology {
     background: #4d85d1;
 }
-.post-category-yui {
+.post-category-tests {
+    background: #3f8f3e;
+}
+.post-category-devops {
     background: #8156a7;
 }
-.post-category-js {
-    background: #df2d4f;
+
+.post-links .pure-button {
+    margin: 0 0.3em 0.3em 0;
+}
+
+.lang-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    margin-bottom: 0.5em;
+}
+.lang-switch-button {
+    padding: 0.3em 0.9em;
+    border: 1px solid #4d85d1;
+    border-radius: 2em;
+    background: #fff;
+    color: #4d85d1;
+    font-size: 80%;
+    cursor: pointer;
+}
+.lang-switch-button:hover,
+.lang-switch-button:focus-visible {
+    background: #eef3fb;
+}
+.lang-switch-button[aria-pressed="true"] {
+    background: #4d85d1;
+    color: #fff;
 }
 
 .post-images {
@@ -141,6 +170,46 @@ h3 {
     margin-left: 1em;
     color: #fff;
     text-shadow: 0 1px 1px #333;
+}
+
+/* Photo grid: every tile is cropped to the same size so rows and columns line up.
+   A .photo-tile-tall tile spans two rows. */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 180px;
+    gap: 4px;
+    margin: 1em 0 2em;
+}
+.photo-tile {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+}
+.photo-tile img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+}
+.photo-tile figcaption {
+    position: absolute;
+    left: 1em;
+    right: 1em;
+    bottom: 0.8em;
+    color: #fff;
+    font-size: 1.17em;
+    font-weight: 100;
+    text-shadow: 0 1px 2px #333;
+}
+.photo-tile-tall {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+/* A .photo-tile-wide tile spans two columns. */
+.photo-tile-wide {
+    grid-column: span 2;
 }
 
 .footer {
@@ -174,6 +243,14 @@ h3 {
 
     .footer {
         text-align: center;
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 260px;
+    }
+    .photo-tile-tall {
+        grid-column: span 1;
     }
 }
 
